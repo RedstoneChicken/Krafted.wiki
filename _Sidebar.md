@@ -1,4 +1,8 @@
 SIDEBAR :D
 
-- [[HOME]]
-- [link](https://youtube.com)
+### [Home](home)
+
+- [HOME](link)
+- [[link]]
+
+---
