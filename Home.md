@@ -1,2 +1,9 @@
-![krafted2logo](https://user-images.githubusercontent.com/94724551/214218070-c5c2c2e1-0228-4730-a249-bf80314fc8a8.png)
-Welcome to the Official WIKI for Krafted
+
+<div align="center">
+<img width="*" height="*" src="https://user-images.githubusercontent.com/94724551/214218957-5b75e29f-b321-408d-b7dd-a9f7ad78fe62.png">
+
+# Welcome to the Krafted Wiki
+
+E
+
+</div>
