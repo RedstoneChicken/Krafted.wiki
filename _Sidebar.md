@@ -6,3 +6,5 @@ SIDEBAR :D
 - [[link]]
 
 ---
+
+### [Wiki](wiki)
