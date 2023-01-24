@@ -2,9 +2,13 @@ SIDEBAR :D
 
 ### [Home](home)
 
-- [HOME](link)
-- [[link]]
+- [About](about)
+- [Links](links)
 
 ---
 
 ### [Wiki](wiki)
+
+- v1
+- v2
+- Lite
