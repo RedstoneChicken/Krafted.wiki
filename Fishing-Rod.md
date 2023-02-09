@@ -1,0 +1,1 @@
+The fishing rod is now made through the tackle box in the azureculture fishing addon. You can craft it by creating the rod, the bob, the hook, and the line and then combining them inside the tackle box crafting grid to create the fishing rod.
