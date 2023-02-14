@@ -11,16 +11,13 @@
 
 - v1
 <details> <summary>v2</summary>
-<p>
-<details> <summary>(addon name)</summary>
-<p>
 
+<details> <summary>(addon name)</summary>
 <details> <summary>Items</summary>
-<p>
-<a href="https://github.com/RedstoneChicken/Krafted/wiki/Fishing-Rod">Fishing Rod</a>
-</p>
+<p> <a href="https://github.com/RedstoneChicken/Krafted/wiki/Fishing-Rod">Fishing Rod</a> </p>
 </details>
-</p>
+</details>
+
 </details>
 
 - Lite
