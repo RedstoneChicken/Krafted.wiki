@@ -16,6 +16,9 @@
 <details> <summary>Items</summary>
 <p> <a href="https://github.com/RedstoneChicken/Krafted/wiki/Fishing-Rod">Fishing Rod</a> </p>
 </details>
+<details> <summary>Blocks</summary>
+<p> <a href="link">(item)</a> </p>
+</details>
 </details>
 
 </details>
