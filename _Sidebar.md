@@ -10,7 +10,7 @@
 ### [Wiki](wiki)
 
  [v1](v1)
-<details> <summary>[v2](v2)</summary>
+<details> <summary><a href="v2">v2</a></summary>
 
 <details> <summary>(addon name)</summary>
 <details> <summary>Items</summary>
