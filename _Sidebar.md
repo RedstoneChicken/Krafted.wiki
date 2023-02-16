@@ -22,8 +22,7 @@
 </details>
 
 <details> <summary>Feather Plucking Good</summary>
-<summary>Features</summary>
-<p> <a href="https://github.com/RedstoneChicken/Krafted/wiki/feather-plucking-good">Feather Plucking Good</a> </p>
+<summary><a href="https://github.com/RedstoneChicken/Krafted/wiki/feather-plucking-good">Features</a></summary>
 </details>
 
 </details>
