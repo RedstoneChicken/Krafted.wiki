@@ -4,6 +4,6 @@
 
 # Welcome to the Krafted Wiki
 
-Click "WIKI" on the sidebar 
+Navigate through the sidebar 
 
 </div>
