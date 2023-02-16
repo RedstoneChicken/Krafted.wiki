@@ -1,0 +1,1 @@
+Just craft a pair of shears and use them on a chicken and they will drop some feathers
