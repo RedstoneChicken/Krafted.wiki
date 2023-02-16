@@ -9,8 +9,8 @@
 
 ### [Wiki](wiki)
 
-- v1
-<details> <summary>v2</summary>
+ [v1](v1)
+<details> <summary>[v2](v2)</summary>
 
 <details> <summary>(addon name)</summary>
 <details> <summary>Items</summary>
