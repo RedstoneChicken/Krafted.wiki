@@ -10,17 +10,23 @@
 ### [Wiki](wiki)
 
  [v1](v1)
+
+
 <details> <summary><a href="v2">v2</a></summary>
 
-<details> <summary>(addon name)</summary>
-<details> <summary>Items</summary>
+<details> <summary>Azureculture</summary>
+<summary>Items</summary>
 <p> <a href="https://github.com/RedstoneChicken/Krafted/wiki/Fishing-Rod">Fishing Rod</a> </p>
-</details>
-<details> <summary>Blocks</summary>
+<summary>Blocks</summary>
 <p> <a href="link">(item)</a> </p>
 </details>
+
+<details> <summary>Feather Plucking Good</summary>
+<summary>Features</summary>
+<p> <a href="https://github.com/RedstoneChicken/Krafted/wiki/fpg">Feather Plucking Good</a> </p>
 </details>
 
 </details>
 
-- Lite
+
+ [lite](lite)
