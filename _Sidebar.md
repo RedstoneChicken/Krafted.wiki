@@ -18,7 +18,7 @@
 <summary>Items</summary>
 <p> <a href="https://github.com/RedstoneChicken/Krafted/wiki/Fishing-Rod">Fishing Rod</a> </p>
 <summary>Blocks</summary>
-<p> <a href="items">(item)</a> </p>
+<p> <a href="Items">(Items)</a> </p>
 </details>
 
 <details> <summary>Feather Plucking Good</summary>
