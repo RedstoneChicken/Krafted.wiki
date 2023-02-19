@@ -3,23 +3,23 @@
 
 |Common| |Uncommon | |Rare| |Epic| |Legendary| |Mythic| |Extra|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-[Blinding Sac](blinding_sac)| |[Bush Camou](bush_camou)|
-[Clay Bricks](clay_bricks)|  |[Drowned Shards](drowned_shards)|
-[Dynamite](dynamite)|  |[Feather Fall](feather_fall)|
-[Ender Wand](ender_wand)|  |[Greeny Waste](greeny_waste)|
-[Eternal Steak](eternal_steak)|  |[Herbal Drink](herbal_drink)|
-[Filling Bundle](filling_bundle)|  |[Hunting Rope](hunting_rope)|
-[Fishing Net](fishing_net)|  |[Invisibility Cloak](invisibility_cloak)|
-[Ghast Ball](ghast_ball)|  |[Knockback Stick](knockback_stick)|
-[Glass of Wine](glass_of_wine)|  |[Silver Ring](silver_ring)|
-[Golem Kit](golem_kit)| |[Snow Figure](snow_figure)|
-[Haste Spell](haste_spell)| |[Solar Glass](solar_glass)|
-[Health Potion](health_potion)| |[Spear](spear)|
-[Jump Boots](jump_boots)| |[Stingy Hive](stingy_hive)|
-[Pillaging Shield](pillaging_shield)| |[Weakening Flower](weakening_flower)|
-[Quiver](quiver)| |[XP Tome](xp_tome)|
-[Remote](remote)|
-[Smoke Canister](smoke_canister)|
-[Speed Boots](speed_boots)|
-[TNT Book](tnt_book)|
-[Water Sprayer](water_sprayer)|
+[Blinding Sac](blinding_sac)| |[Bush Camou](bush_camou)| | | | | | | | | |[Weather Scroll](weather_scroll) |
+[Clay Bricks](clay_bricks)|  |[Drowned Shards](drowned_shards)| | | | | | | | | | [|
+[Dynamite](dynamite)|  |[Feather Fall](feather_fall)| | | | | | | | | | |
+[Ender Wand](ender_wand)|  |[Greeny Waste](greeny_waste)| | | | | | | | | | |
+[Eternal Steak](eternal_steak)|  |[Herbal Drink](herbal_drink)| | | | | | | | | | |
+[Filling Bundle](filling_bundle)|  |[Hunting Rope](hunting_rope)| | | | | | | | | | |
+[Fishing Net](fishing_net)|  |[Invisibility Cloak](invisibility_cloak)| | | | | | | | | | |
+[Ghast Ball](ghast_ball)|  |[Knockback Stick](knockback_stick)| | | | | | | | | | |
+[Glass of Wine](glass_of_wine)|  |[Silver Ring](silver_ring)| | | | | | | | | | |
+[Golem Kit](golem_kit)| |[Snow Figure](snow_figure)| | | | | | | | | | |
+[Haste Spell](haste_spell)| |[Solar Glass](solar_glass)| | | | | | | | | | |
+[Health Potion](health_potion)| |[Spear](spear)| | | | | | | | | | |
+[Jump Boots](jump_boots)| |[Stingy Hive](stingy_hive)| | | | | | | | | | |
+[Pillaging Shield](pillaging_shield)| |[Weakening Flower](weakening_flower)| | | | | | | | | | |
+[Quiver](quiver)| |[XP Tome](xp_tome)| | | | | | | | | | |
+[Remote](remote)| | | | | | | | | | | | |
+[Smoke Canister](smoke_canister)| | | | | | | | | | | | |
+[Speed Boots](speed_boots)| | | | | | | | | | | | |
+[TNT Book](tnt_book)| | | | | | | | | | | | |
+[Water Sprayer](water_sprayer)| | | | | | | | | | | | |
