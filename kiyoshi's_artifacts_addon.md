@@ -3,10 +3,10 @@
 
 |Common| |Uncommon | |Rare| |Epic| |Legendary| |Mythic| |Extra|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-[Blinding Sac](blinding_sac)| |[Bush Camou](bush_camou)| | | | | | | | | |[Weather Scroll](weather_scroll) |
-[Clay Bricks](clay_bricks)|  |[Drowned Shards](drowned_shards)| | | | | | | | | | [|
-[Dynamite](dynamite)|  |[Feather Fall](feather_fall)| | | | | | | | | | |
-[Ender Wand](ender_wand)|  |[Greeny Waste](greeny_waste)| | | | | | | | | | |
+[Blinding Sac](blinding_sac)| |[Bush Camou](bush_camou)| |[Chorus Amulet](chorus_amulet) | | | | | | | |[Weather Scroll](weather_scroll) |
+[Clay Bricks](clay_bricks)|  |[Drowned Shards](drowned_shards)| |[Dummy Totem](dummy_totem) | | | | | | | | |
+[Dynamite](dynamite)|  |[Feather Fall](feather_fall)| |[Eternal Candle](eternal_candle) | | | | | | | | |
+[Ender Wand](ender_wand)|  |[Greeny Waste](greeny_waste)| |[Golden Soup](golden_soup) | | | | | | | | |
 [Eternal Steak](eternal_steak)|  |[Herbal Drink](herbal_drink)| | | | | | | | | | |
 [Filling Bundle](filling_bundle)|  |[Hunting Rope](hunting_rope)| | | | | | | | | | |
 [Fishing Net](fishing_net)|  |[Invisibility Cloak](invisibility_cloak)| | | | | | | | | | |
