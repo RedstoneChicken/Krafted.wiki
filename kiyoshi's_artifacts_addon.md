@@ -1,7 +1,7 @@
 
 >Work In Progress. Some pages are empty or uncreated.
 
-|Common| |Uncommon | |Rare| |Epic| |Legendary| |Mythic| |Extra|
+|Common| |Uncommon | |Rare     | |Epic     | |Legendary| |Mythic| |Extra|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 [Blinding Sac](blinding_sac)| |[Bush Camou](bush_camou)| |[Chorus Amulet](chorus_amulet) | | | | | | | |[Weather Scroll](weather_scroll) |
 [Clay Bricks](clay_bricks)|  |[Drowned Shards](drowned_shards)| |[Dummy Totem](dummy_totem) | | | | | | | | |
