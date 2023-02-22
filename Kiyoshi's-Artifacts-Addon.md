@@ -12,7 +12,7 @@
 [Fishing Net](Fishing-Net)          |   |[Invisibility Cloak](Invisibility-Cloak)|   |[Launchup Ball](Launchup-Ball)        |
 [Ghast Ball](Ghast-Ball)            |   |[Knockback Stick](Knockback-Stick)      |   |[Lifesteal Leather](Lifesteal-Leather)|
 [Glass of Wine](Glass-of-Wine)      |   |[Silver Ring](Silver-Ring)              |   |[Shulker Stone](Shulker-Stone)        |
-[Golem Kit](Golem-Kit)              |   |[Snow Figure](Snow-Figure)              |   |[Villagers Medal](Villagers-Medal)    |
+[Golem Kit](Golem-Kit)              |   |[Snow Figure](Snow-Figure)              |   |[Villager's Medal](Villager's-Medal)  |
 [Haste Spell](Haste-Spell)          |   |[Solar Glass](Solar-Glass)              |   |                                      |
 [Health Potion](Health-Potion)      |   |[Spear](Spear)                          |   |                                      |
 [Jump Boots](Jump-Boots)            |   |[Stingy Hive](Stingy-Hive)              |   |                                      |
@@ -24,10 +24,26 @@
 [TNT Book](TNT-Book)                |   |                                        |   |                                      |
 [Water Sprayer](Water-Sprayer)      |   |                                        |   |                                      |
 
-|Epic                               |   |Legendary                               |   |Mythic                           |   
-|-----------------------------------|---|----------------------------------------|---|---------------------------------|
-|                                   |   |                                        |   |                                 |   
-|                                   |   |                                        |   |                                 |
+|Epic                                      |   |Legendary                               |   |Mythic                           |   
+|------------------------------------------|---|----------------------------------------|---|---------------------------------|
+|[Aura Goggles](Aura-Goggles)              |   |                                        |   |                                 |   
+|[Blast Crystal](Blast-Crystal)            |   |                                        |   |                                 |
+|[Blazing Coil](Blazing-Coil)              |   |                                        |   |                                 |
+|[Chill Blade](Chill-Blade)                |   |                                        |   |                                 |
+|[Concussion Shell](Concussion-Shell)      |   |                                        |   |                                 |
+|[Coral Totem](Coral-Totem)                |   |                                        |   |                                 |
+|[Dragon Ring](Dragon-Ring)                |   |                                        |   |                                 |
+|[Dripstone Fragment](Dripstone-Fragment)  |   |                                        |   |                                 |
+|[Enderstone Necklace](Enderstone-Necklace)|   |                                        |   |                                 |
+|[Lightning Rod](Lightning-Rod)            |   |                                        |   |                                 |
+|[Midnight Berries](Midnight-Berries)      |   |                                        |   |                                 |
+|[Night Clock](Night-Clock)                |   |                                        |   |                                 |
+|[Rapid Crossbow](Rapid-Crossbow)          |   |                                        |   |                                 |
+|[Ring of Fire](Ring-of-Fire)              |   |                                        |   |                                 |
+|[Rocket Boost](Rocket-Boost)              |   |                                        |   |                                 |
+|[Viking's Horn](Viking's-Horn)            |   |                                        |   |                                 |
+|[Winter Disc](Winter-Disc)                |   |                                        |   |                                 |
+|[Wither Star](Wither-Star)                |   |                                        |   |                                 |
 
 |Extra                            |
 |---------------------------------|
