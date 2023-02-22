@@ -1,30 +1,34 @@
 
 >Work In Progress. Some pages are empty or uncreated.
 
-|Common                             |   |Uncommon                                |   |Rare                             |
-|-----------------------------------|---|----------------------------------------|---|---------------------------------|
-[Blinding Sac](Blinding-Sac)        |   |[Bush Camou](bush_camou)                |   |[Chorus Amulet](chorus_amulet)   |
-[Clay Bricks](Clay-Bricks)          |   |[Drowned Shards](drowned_shards)        |   |[Dummy Totem](dummy_totem)       |
-[Dynamite](dynamite)                |   |[Feather Fall](feather_fall)            |   |[Eternal Candle](eternal_candle) |
-[Ender Wand](ender_wand)            |   |[Greeny Waste](greeny_waste)            |   |[Golden Soup](golden_soup)       |
-[Eternal Steak](eternal_steak)      |   |[Herbal Drink](herbal_drink)            |   |                                 |
-[Filling Bundle](filling_bundle)    |   |[Hunting Rope](hunting_rope)            |   |                                 |
-[Fishing Net](fishing_net)          |   |[Invisibility Cloak](invisibility_cloak)|   |                                 |
-[Ghast Ball](ghast_ball)            |   |[Knockback Stick](knockback_stick)      |   |                                 |
-[Glass of Wine](glass_of_wine)      |   |[Silver Ring](silver_ring)              |   |                                 |
-[Golem Kit](golem_kit)              |   |[Snow Figure](snow_figure)              |   |                                 |
-[Haste Spell](haste_spell)          |   |[Solar Glass](solar_glass)              |   |                                 |
-[Health Potion](health_potion)      |   |[Spear](spear)                          |   |                                 |
-[Jump Boots](jump_boots)            |   |[Stingy Hive](stingy_hive)              |   |                                 |
-[Pillaging Shield](pillaging_shield)|   |[Weakening Flower](weakening_flower)    |   |                                 |
-[Quiver](quiver)                    |   |[XP Tome](xp_tome)                      |   |                                 |
-[Remote](remote)                    |   |                                        |   |                                 |
-[Smoke Canister](smoke_canister)    |   |                                        |   |                                 |
-[Speed Boots](speed_boots)          |   |                                        |   |                                 |
-[TNT Book](tnt_book)                |   |                                        |   |                                 |
-[Water Sprayer](water_sprayer)      |   |                                        |   |                                 |
+|Common                             |   |Uncommon                                |   |Rare                                  |
+|-----------------------------------|---|----------------------------------------|---|--------------------------------------|
+[Blinding Sac](Blinding-Sac)        |   |[Bush Camou](Bush-Camou)                |   |[Chorus Amulet](Chorus-Amulet)        |
+[Clay Bricks](Clay-Bricks)          |   |[Drowned Shards](Drowned-Shards)        |   |[Dummy Totem](Dummy-Totem)            |
+[Dynamite](Dynamite)                |   |[Feather Fall](Feather-Fall)            |   |[Eternal Candle](Eternal-Candle)      |
+[Ender Wand](Ender-Wand)            |   |[Greeny Waste](Greeny-Waste)            |   |[Golden Soup](Golden-Soup)            |
+[Eternal Steak](Eternal-Steak)      |   |[Herbal Drink](Herbal-Drink)            |   |[Gravity Template](Gravity-Template)  |
+[Filling Bundle](Filling-Bundle)    |   |[Hunting Rope](Hunting-Rope)            |   |[Green Goggles](Green-Goggles)        |
+[Fishing Net](Fishing-Net)          |   |[Invisibility Cloak](Invisibility-Cloak)|   |[Launchup Ball](Launchup-Ball)        |
+[Ghast Ball](Ghast-Ball)            |   |[Knockback Stick](Knockback-Stick)      |   |[Lifesteal Leather](Lifesteal-Leather)|
+[Glass of Wine](Glass-of-Wine)      |   |[Silver Ring](Silver-Ring)              |   |[Shulker Stone](Shulker-Stone)        |
+[Golem Kit](Golem-Kit)              |   |[Snow Figure](Snow-Figure)              |   |[Villagers Medal](Villagers-Medal)    |
+[Haste Spell](Haste-Spell)          |   |[Solar Glass](Solar-Glass)              |   |                                      |
+[Health Potion](Health-Potion)      |   |[Spear](Spear)                          |   |                                      |
+[Jump Boots](Jump-Boots)            |   |[Stingy Hive](Stingy-Hive)              |   |                                      |
+[Pillaging Shield](Pillaging-Shield)|   |[Weakening Flower](Weakening-Flower)    |   |                                      |
+[Quiver](Quiver)                    |   |[XP Tome](XP-Tome)                      |   |                                      |
+[Remote](Remote)                    |   |                                        |   |                                      |
+[Smoke Canister](Smoke-Canister)    |   |                                        |   |                                      |
+[Speed Boots](Speed-Boots)          |   |                                        |   |                                      |
+[TNT Book](TNT-Book)                |   |                                        |   |                                      |
+[Water Sprayer](Water-Sprayer)      |   |                                        |   |                                      |
 
-|Epic     |   |Legendary|   |Mythic|   |Extra                            |
-|---------|---|---------|---|------|---|---------------------------------|
-|         |   |         |   |      |   |[Weather Scroll](weather_scroll) |
-|         |   |         |   |      |   |                                 |
+|Epic                               |   |Legendary                               |   |Mythic                           |   
+|-----------------------------------|---|----------------------------------------|---|---------------------------------|
+|                                   |   |                                        |   |                                 |   
+|                                   |   |                                        |   |                                 |
+
+|Extra                            |
+|---------------------------------|
+|[Weather Scroll](weather_scroll) |
