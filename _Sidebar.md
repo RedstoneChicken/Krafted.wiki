@@ -12,20 +12,7 @@
  [v1](v1)
 
 
-<details> <summary><a href="v2">v2</a></summary>
-
-<details> <summary>Azureculture</summary>
-<summary>Items</summary>
-<p> <a href="https://github.com/RedstoneChicken/Krafted/wiki/Fishing-Rod">Fishing Rod</a> </p>
-<summary>Blocks</summary>
-<p> <a href="Items">(Items)</a> </p>
-</details>
-
-<details> <summary>Feather Plucking Good</summary>
-<summary><a href="https://github.com/RedstoneChicken/Krafted/wiki/feather-plucking-good">Features</a></summary>
-</details>
-
-</details>
+[V2](v2)
 
 
  [lite](lite)
