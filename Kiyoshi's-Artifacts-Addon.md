@@ -26,12 +26,12 @@
 
 |Epic                                      |   |Legendary                               |   |Mythic                           |   
 |------------------------------------------|---|----------------------------------------|---|---------------------------------|
-|[Aura Goggles](Aura-Goggles)              |   |                                        |   |                                 |   
-|[Blast Crystal](Blast-Crystal)            |   |                                        |   |                                 |
-|[Blazing Coil](Blazing-Coil)              |   |                                        |   |                                 |
-|[Chill Blade](Chill-Blade)                |   |                                        |   |                                 |
-|[Concussion Shell](Concussion-Shell)      |   |                                        |   |                                 |
-|[Coral Totem](Coral-Totem)                |   |                                        |   |                                 |
+|[Aura Goggles](Aura-Goggles)              |   |[Evocation Wand](Evocation-Wand)        |   |[Basalt Walk](Basalt-Walk)       |   
+|[Blast Crystal](Blast-Crystal)            |   |[Magma Gloves](Magma-Gloves)            |   |[Egg Capturer](Egg-Capturer)     |
+|[Blazing Coil](Blazing-Coil)              |   |[Necro Skull](Necro-Skull)              |   |                                 |
+|[Chill Blade](Chill-Blade)                |   |[North Fan](North-Fan)                  |   |                                 |
+|[Concussion Shell](Concussion-Shell)      |   |[Ore Upgrade](Ore-Upgrade)              |   |                                 |
+|[Coral Totem](Coral-Totem)                |   |[Wither Bone](Wither-Bone)              |   |                                 |
 |[Dragon Ring](Dragon-Ring)                |   |                                        |   |                                 |
 |[Dripstone Fragment](Dripstone-Fragment)  |   |                                        |   |                                 |
 |[Enderstone Necklace](Enderstone-Necklace)|   |                                        |   |                                 |
