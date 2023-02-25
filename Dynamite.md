@@ -1,5 +1,9 @@
-![Dynamite](https://user-images.githubusercontent.com/58829269/220853572-f504cf90-32f5-422d-a499-b1566797cfe7.png)
+![Dynamite](https://user-images.githubusercontent.com/58829269/221352104-72ba9a63-af31-4f74-90f2-2c078c22d84f.png)
 
+## Lore
+Spelunker's enchanted boom stick.
+
+## Usage
 Places an active TNT at your feet.
 
 |Attributes/Effects|Duration    |
